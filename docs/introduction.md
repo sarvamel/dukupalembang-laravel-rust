@@ -1,7 +1,7 @@
 # dukupalembang-laravel
 
 `dukupalembang-laravel` menyediakan tipe uang, pajak, dan pembulatan untuk package
-Laravel for Rust di backend kafe `kedondongmasam`.
+Laravel for Rust.
 
 Provider `DukuPalembangServiceProvider` mendaftarkan migrasi kosong. Daftarkan provider
 di aplikasi:
