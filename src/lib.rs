@@ -1,7 +1,7 @@
 //! Money, tax, and rounding primitives for [Laravel for Rust](https://crates.io/crates/laravel-rust).
 //!
-//! [`DukuPalembangServiceProvider`] registers the package's migrations. Register it in
-//! your application:
+//! The package stays a Laravel for Rust package: [`DukuPalembangServiceProvider`] registers an
+//! empty migration set, and the domain types below stay independent of the framework.
 //!
 //! ```no_run
 //! use laravel::Application;
@@ -14,6 +14,14 @@
 //!     .create();
 //! ```
 
+mod currency;
+mod error;
+mod money;
 mod provider;
+mod rate;
 
+pub use currency::Currency;
+pub use error::DukuError;
+pub use money::{Allocation, Money};
 pub use provider::DukuPalembangServiceProvider;
+pub use rate::{Rounding, TaxMode, TaxRate};

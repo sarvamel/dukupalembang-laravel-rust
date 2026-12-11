@@ -9,3 +9,4 @@ All notable changes to this project are documented here. The format follows
 ### Added
 
 - Initial package scaffold from the `everything-laravel-rust` template.
+- `Currency`, `Money`, `TaxRate`, `Rounding`, `TaxMode`, and `DukuError` with checked arithmetic, explicit rounding, inclusive and exclusive tax, weighted allocation, and formatting.
