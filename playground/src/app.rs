@@ -1,12 +1,12 @@
 use laravel::Application;
 use laravel::foundation::ApplicationBuilder;
 
-use dukupalembang_laravel::DukuPalembangServiceProvider;
+use dukupalembang_laravel::DukupalembangServiceProvider;
 
 pub(crate) fn configure() -> ApplicationBuilder {
     Application::configure()
         .with_providers(|providers| {
-            providers.add(DukuPalembangServiceProvider);
+            providers.add(DukupalembangServiceProvider);
         })
         .with_routing(|routing, _| {
             routing.web(|route| {

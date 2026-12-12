@@ -3,16 +3,16 @@
 `dukupalembang-laravel` menyediakan tipe uang, pajak, dan pembulatan untuk package
 Laravel for Rust.
 
-Provider `DukuPalembangServiceProvider` mendaftarkan migrasi kosong. Daftarkan provider
+Provider `DukupalembangServiceProvider` mendaftarkan migrasi kosong. Daftarkan provider
 di aplikasi:
 
 ```rust
 use laravel::Application;
-use dukupalembang_laravel::DukuPalembangServiceProvider;
+use dukupalembang_laravel::DukupalembangServiceProvider;
 
 let app = Application::configure()
     .with_providers(|providers| {
-        providers.add(DukuPalembangServiceProvider);
+        providers.add(DukupalembangServiceProvider);
     })
     .create();
 ```
