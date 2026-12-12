@@ -3,7 +3,7 @@
 Package Laravel for Rust untuk uang, pajak, dan pembulatan.
 
 - Crate: `dukupalembang-laravel`
-- Provider: `DukuPalembangServiceProvider`, mendaftarkan migrasi kosong
+- Provider: `DukupalembangServiceProvider`, mendaftarkan migrasi kosong
 - Target: Rust 1.99, edition 2024, `laravel-rust` 0.3.0
 
 ## Tipe
