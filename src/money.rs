@@ -268,6 +268,52 @@ mod tests {
     }
 
     #[test]
+    fn sub_rejects_overflow() {
+        assert_eq!(
+            Money::new(i64::MIN, Currency::idr()).sub(&idr(1)).unwrap_err(),
+            DukuError::Overflow
+        );
+        assert_eq!(
+            Money::new(i64::MAX, Currency::idr()).sub(&idr(-1)).unwrap_err(),
+            DukuError::Overflow
+        );
+    }
+
+    #[test]
+    fn full_rate_exclusive_tax_equals_the_amount() {
+        let rate = TaxRate::new(10_000).unwrap();
+
+        assert_eq!(
+            idr(1_234).tax(rate, TaxMode::Exclusive, Rounding::HalfUp).unwrap(),
+            idr(1_234)
+        );
+    }
+
+    #[test]
+    fn inclusive_tax_keeps_net_and_tax_exact() {
+        let roundings = [Rounding::HalfUp, Rounding::HalfEven, Rounding::Down, Rounding::Up];
+
+        for basis_points in [0, 1, 1_100, 9_999, 10_000] {
+            let rate = TaxRate::new(basis_points).unwrap();
+
+            for amount in [-1_001i64, -7, -1, 0, 1, 7, 999, 1_001, i64::MIN, i64::MAX] {
+                let total = Money::new(amount, Currency::idr());
+
+                for rounding in roundings {
+                    let tax = total.tax(rate, TaxMode::Inclusive, rounding).unwrap();
+                    let net = total.sub(&tax).unwrap();
+
+                    assert_eq!(
+                        net.add(&tax).unwrap(),
+                        total,
+                        "amount {amount} at {basis_points} bps with {rounding:?}"
+                    );
+                }
+            }
+        }
+    }
+
+    #[test]
     fn multiplies_by_integer_quantity() {
         assert_eq!(idr(1_250).mul_quantity(4).unwrap(), idr(5_000));
         assert_eq!(idr(-1_250).mul_quantity(4).unwrap(), idr(-5_000));
