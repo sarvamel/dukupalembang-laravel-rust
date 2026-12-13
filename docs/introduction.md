@@ -39,12 +39,14 @@ assert_eq!(total.format(), "IDR 75,000");
 
 ## Instalasi
 
-Selama package belum dipublikasikan, gunakan path dependency ke direktori sibling:
+Crate tersedia di crates.io:
 
 ```toml
 [dependencies]
-dukupalembang-laravel = { path = "../dukupalembang-laravel-rust" }
+dukupalembang-laravel = "0.1"
 ```
+
+Daftarkan `DukupalembangServiceProvider` seperti di `docs/installation.md`.
 
 Pembulatan memakai `Rounding` yang dipilih pemanggil. Tidak ada pembulatan diam-diam
 dan tidak ada `f64`.
