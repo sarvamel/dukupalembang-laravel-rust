@@ -9,7 +9,7 @@ floating-point value:
 3. How are fractional minor units rounded?
 4. How does a total split across weighted rows without losing a unit?
 
-Package `dukupalembang-laravel` `0.1.1`, commit `1e81775`, Rust `1.99`, analyzed `2026-12-14`.
+Package `dukupalembang-laravel` `0.1.8`, commit `1e81775`, Rust `1.99`, analyzed `2026-12-14`.
 
 ## Who this is for
 

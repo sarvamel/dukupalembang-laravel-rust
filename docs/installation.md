@@ -3,7 +3,7 @@
 This page adds `dukupalembang-laravel` to a Laravel for Rust application and proves the package
 boots.
 
-Package `dukupalembang-laravel` `0.1.1`, commit `1e81775`, Rust `1.99`.
+Package `dukupalembang-laravel` `0.1.8`, commit `1e81775`, Rust `1.99`.
 
 ## Before you start
 

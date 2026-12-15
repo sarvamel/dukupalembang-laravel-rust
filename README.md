@@ -6,7 +6,7 @@ Integer money, tax, and rounding primitives for [Laravel for Rust](https://crate
 
 | Field | Value |
 | --- | --- |
-| Version | `0.1.1` |
+| Version | `0.1.8` |
 | Runtime | Rust `1.99`, edition 2024 |
 | Framework | `laravel-rust` `0.3.0` with the `database` feature |
 | Database | None; the provider registers an empty migration set |

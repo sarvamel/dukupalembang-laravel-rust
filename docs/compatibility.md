@@ -1,6 +1,6 @@
 # Compatibility
 
-Package `dukupalembang-laravel` `0.1.1`, commit `1e81775`, analyzed `2026-12-14`.
+Package `dukupalembang-laravel` `0.1.8`, commit `1e81775`, analyzed `2026-12-14`.
 
 ## Supported versions
 
