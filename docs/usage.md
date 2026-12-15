@@ -1,6 +1,6 @@
 # Usage
 
-Each section solves one task. The examples use `dukupalembang-laravel` `0.1.1` and can run as a
+Each section solves one task. The examples use `dukupalembang-laravel` `0.1.8` and can run as a
 binary or a test module.
 
 ## Compute exclusive tax

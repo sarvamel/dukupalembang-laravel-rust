@@ -3,7 +3,7 @@
 The package is a value-type library inside a Laravel for Rust package shell. The domain modules
 do not import the framework; the provider is the only framework-facing file.
 
-Package `dukupalembang-laravel` `0.1.1`, commit `1e81775`.
+Package `dukupalembang-laravel` `0.1.8`, commit `1e81775`.
 
 ## Module layout
 

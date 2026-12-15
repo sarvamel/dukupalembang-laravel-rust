@@ -4,7 +4,7 @@ Every fallible operation returns `Result<T, DukuError>`. `DukuError` implements
 `std::error::Error` through `thiserror` and derives `Debug`, `PartialEq`, and `Eq`
 (`src/error.rs:1-5`).
 
-Package `dukupalembang-laravel` `0.1.1`, commit `1e81775`.
+Package `dukupalembang-laravel` `0.1.8`, commit `1e81775`.
 
 ## Error shape
 
